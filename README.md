@@ -2,7 +2,7 @@
 
 # Nguyen Nhat Hoang
 
-### Aspiring Security Engineer | SOC & DFIR | Detection Engineering
+### Security Engineer | SOC & DFIR | Detection Engineering
 
 Cybersecurity student focused on building practical defensive security skills across security operations, incident response, threat detection, and cloud identity. I enjoy investigating suspicious activity, turning findings into actionable detections, and strengthening systems through hands-on projects and research in authorized lab environments.
 
