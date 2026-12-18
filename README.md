@@ -6,7 +6,7 @@
 
 Cybersecurity student focused on building practical defensive security skills across security operations, incident response, threat detection, and cloud identity. I enjoy investigating suspicious activity, turning findings into actionable detections, and strengthening systems through hands-on projects and research in authorized lab environments.
 
-[Email](mailto:nguyennhathoang17072004@gmail.com) · [LinkedIn](https://www.linkedin.com/) · Da Nang, Vietnam
+[Email](mailto:nguyennhathoang17072004@gmail.com) · Da Nang, Vietnam
 
 </div>
 
